@@ -308,6 +308,23 @@ h3 {
   background: var(--canvas-parchment);
 }
 
+.course-list {
+  margin-top: 32px;
+}
+
+.course-list p {
+  margin: 0;
+  font-size: 1.75rem;
+  line-height: 1.14;
+  font-weight: 400;
+  letter-spacing: 0.196px;
+  color: var(--body-on-dark);
+}
+
+.course-list p + p {
+  margin-top: 16px;
+}
+
 .usage-card p + p {
   margin-top: 16px;
 }
